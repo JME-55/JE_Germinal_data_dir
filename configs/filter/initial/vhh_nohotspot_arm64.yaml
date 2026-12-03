@@ -3,3 +3,7 @@
 clashes:
   value: 1
   operator: '<'
+
+binder_near_hotspot:
+  value: true
+  operator: '=='
